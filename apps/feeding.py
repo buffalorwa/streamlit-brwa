@@ -19,8 +19,8 @@ popup_dict = {'source':"Data Source",'inside_bnr':"Miles from BNRW",
               'gps':'GPS','integrator':'Integrator', 'type': 'Type',
               'last_active':"Last year active",'num_poultry':"Birds/yr",'waste_lbs_yr':'Poultry waste [lbs/yr]'}
 
-@st.cache  
-def popupHTML(row, popup_dict=popup_dict,col1width=50):
+@st.cache_data
+def popupHTML(row, popup_dict=popup_dict, col1width=50):
     '''Create custom HTML for popup.
 
     Parameters
